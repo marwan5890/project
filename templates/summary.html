@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summary Page</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/header.css') }}">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: var(--third-bg-color);
+            direction: rtl;
+        }
+
+        .container {
+            background-color: var(--fourth-bg-color);
+            width: 100%;
+            max-width: 600px;
+            padding: 30px;
+            border-radius: 14px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+            margin: 100px auto 40px auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: var(--main-bg-color);
+            margin-bottom: 20px;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            resize: vertical;
+            font-size: 15px;
+            background-color: var(--third-bg-color);
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 12px;
+            background-color: var(--secondary-bg-color);
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background-color: var(--main-bg-color);
+        }
+
+        .summary-box {
+            margin-top: 25px;
+            padding: 15px;
+            background-color: var(--third-bg-color);
+            border-radius: 10px;
+            color: var(--main-bg-color);
+        }
+
+        .summary-box h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .summary-box p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئيسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الأمراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معنا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر إصابتك</a></li>
+            <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف على نفسك</a></li>
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='images/logo.png')}}" alt="Logo">
+        </div>
+    </header>
+
+    <!-- Content -->
+    <div class="container">
+        <h2>تلخيص المقالات</h2>
+
+        <form method="post">
+            <textarea name="aricle" rows="10" placeholder="اكتب المقال هنا..."></textarea>
+            <button type="submit">تلخيص</button>
+        </form>
+
+        {% if summary %}
+        <div class="summary-box">
+            <h3>الملخص:</h3>
+            <p>{{ summary }}</p>
+        </div>
+        {% endif %}
+    </div>
+
+</body>
+
+</html>

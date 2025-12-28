@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>السكتة الدماغية - الأعراض والنصائح</title>
+ <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--fourth-bg-color);
+            margin: 0;
+            padding: 0;
+            color: #222;
+            text-align: center;
+        }
+
+        .content {
+            max-width: 600px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #b71c1c;
+        }
+
+        ul {
+            text-align: right;
+            line-height: 1.8;
+            margin: 10px 20px;
+        }
+
+        .tips {
+            background: #ffebee;
+            padding: 10px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+ <header>
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+
+
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}} " alt="">
+        </div>
+
+    </header>    
+
+    
+    <div class="content">
+        <h2>ما هي السكتة الدماغية؟</h2>
+        <p>
+            السكتة الدماغية هي حالة طبية طارئة تحدث عندما يتوقف تدفق الدم إلى جزء من الدماغ،
+            مما يؤدي إلى تلف خلايا الدماغ خلال دقائق قليلة. وقد تنتج عن انسداد في الأوعية الدموية أو نزيف داخل الدماغ.
+        </p>
+
+        <h2>الأعراض الشائعة</h2>
+        <ul>
+            <li>ضعف مفاجئ أو تنميل في الوجه أو الذراع أو الساق، خاصة في جانب واحد من الجسم.</li>
+            <li>صعوبة في الكلام أو الفهم.</li>
+            <li>تشوش أو فقدان التوازن المفاجئ.</li>
+            <li>صداع شديد مفاجئ دون سبب واضح.</li>
+            <li>مشاكل مفاجئة في الرؤية بعين واحدة أو كلتيهما.</li>
+        </ul>
+
+        <h2>نصائح وإرشادات للوقاية</h2>
+        <div class="tips">
+            <ul>
+                <li>حافظ على ضغط الدم ضمن المعدل الطبيعي.</li>
+                <li>مارس النشاط البدني بانتظام وتناول غذاء صحي.</li>
+                <li>تجنّب التدخين وشرب الكحول.</li>
+                <li>راقب مستويات السكر والكوليسترول في الدم.</li>
+                <li>استشر الطبيب فورًا عند ظهور أي أعراض مفاجئة.</li>
+            </ul>
+        </div>
+
+        <h2>متى يجب التوجه للطبيب فورًا؟</h2>
+        <ul>
+            <li>عند حدوث أي من الأعراض السابقة بشكل مفاجئ.</li>
+            <li>إذا لاحظت ضعفًا أو خدرًا مفاجئًا في جانب من الجسم.</li>
+            <li>إذا كان الكلام متلعثمًا أو يصعب الفهم فجأة.</li>
+        </ul>
+    </div>
+</body>
+</html>

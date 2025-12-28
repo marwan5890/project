@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/diseases.css')}}">
+
+</head>
+
+<body>
+    <header>
+
+        <ul>
+           <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+
+    <section>
+        <div class="sec1">
+            <h1>الامراض</h1>
+
+        </div> 
+
+        <div class="sec2">
+
+
+            <a href="{{url_for('heart1_failture')}}">
+                <div><img src="{{url_for('static',filename = './images/yyuuyy.jpg')}}" alt=""></div>
+                <h1>فشل القلب</h1>
+            </a>
+
+
+            <a href="{{url_for('asthma')}}">
+                <div><img src="{{url_for('static',filename = './images/eee.jpg')}} " alt=""></div>
+                <h1>الربو</h1>
+            </a>
+
+            <a href=" {{url_for('kidney1_failture')}}">
+                <div><img src=" {{url_for('static',filename = './images/ggffgg.jpg')}} " alt=""></div>
+                <h1>الفشل الكلوى</h1>
+            </a>
+
+            <a href="{{url_for('seliac')}}">
+                <div><img src="{{url_for('static',filename = './images/mmnnbb.jpg')}} " alt=""></div>
+                <h1>مرض سيلياك</h1>
+            </a>
+
+
+            <a href="{{url_for('anemia')}}">
+                <div><img src="{{url_for('static',filename = './images/www.jpg')}} " alt=""></div>
+                <h1>فقر الدم</h1>
+            </a>
+            <a href="{{url_for('corona')}}">
+                <div><img src="{{url_for('static',filename = './images/ccvvbb.jpg')}} " alt=""></div>
+                <h1>كورونا</h1>
+            </a>
+
+            <a href="{{url_for('arthritis')}}">
+                <div><img src="{{url_for('static',filename = './images/rrttrrtt.jpg')}} " alt=""></div>
+                <h1>التهاب المفاصل</h1>
+            </a>
+            <a href="{{url_for('crohn')}}">
+                <div><img src="{{url_for('static',filename = './images/qqq.jpg')}}" alt=""></div>
+                <h1>مرض كرون</h1>
+            </a>
+
+            <a href="{{url_for('cancer')}}">
+                <div><img src="{{url_for('static',filename = './images/ccc.jpg')}}  " alt=""></div>
+                <h1>السرطان</h1>
+            </a>
+        </div>
+
+    </section>
+
+    <footer>
+
+        <h1>
+            & copyright جميع الحقوق محفوظة - موقع صحتك
+        </h1>
+
+    </footer>
+
+</body>
+
+
+</html>

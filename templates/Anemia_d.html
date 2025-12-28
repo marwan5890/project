@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/doctors.css')}}">
+
+
+</head>
+
+<body>
+    <header>
+        <ul>
+             <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename = './images/logo.png')}}" alt="">
+        </div>
+    </header>
+
+    <div class="big">
+
+
+        <div class="big1">
+            <h1> اختار مرشد علاجك </h1>
+
+            <ul>
+                <a href="{{url_for('doctors')}}">
+                    <li> امراض الصدر </li>
+                </a>
+                <a href="{{url_for('heart_d')}}">
+                    <li> امراض القلب </li>
+                </a>
+                <a href="{{url_for('kidneys_d')}}">
+                    <li> امراض الكليتان </li>
+                </a>
+                <a href="{{url_for('Diabetes_d')}}">
+                    <li> مرض السكري </li>
+                </a>
+                <a href="{{url_for('Obesity_d')}}">
+                    <li> مرض السمنة </li>
+                </a>
+                <a href="{{url_for('Anemia_d')}}">
+                    <li> مرض فقر الدم </li>
+                </a>
+                <a href="{{url_for('Stomach_d')}}">
+                    <li> امراض المعدة </li>
+                </a>
+                <a href="{{url_for('Liver_d')}}">
+                    <li> امراض الكبد </li>
+                </a>
+
+
+            </ul>
+
+
+
+
+
+
+        </div>
+
+
+       <div class="container">
+
+    <h2> أطباء أمراض الدم وفقر الدم  </h2>
+
+    <div class="big2">
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. طارق فؤاد حلمي </h1>
+            <p> مدينة نصر / شارع الطيران | 01201111344 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. منال عبد الحميد </h1>
+            <p> مصر الجديدة / ميدان المحكمة | 0226901327 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. أحمد محمد إبراهيم </h1>
+            <p> الدقي / شارع التحرير | 01090000840 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. إيمان شوقي </h1>
+            <p> المعادي / شارع النصر | 01201111344 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. محمود عبد العزيز </h1>
+            <p> التجمع الخامس / شارع التسعين | 01201888811 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. نهى الجمل </h1>
+            <p> وسط البلد / شارع رمسيس | 0225756699 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. مصطفى عوض </h1>
+            <p> مدينة نصر / شارع عباس العقاد | 01068886622 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. هالة أبو السعود </h1>
+            <p> المهندسين / شارع جامعة الدول | 01201111344 </p>
+        </div>
+
+    </div>
+</div>
+

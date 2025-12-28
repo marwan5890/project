@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/description.css')}}">
+ <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+</head>
+
+<body>
+
+    <header>
+
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+
+
+
+    <div class="allpage">
+        <div class="container">
+
+            <img src="{{url_for('static',filename='./images/alsaratan/heading.jfif')}}" alt="">
+
+        </div>
+        <div class="الاعراض">
+            <h1>الاعراض</h1>
+
+            <div>
+            </div>
+
+
+            <div class="sec_1">
+                <div class="part">
+
+                    <div>
+                        <img src="{{url_for('static',filename='./images/alsaratan/high temp.png')}}" alt="">
+                    </div>
+                    <h1>ارتفاع في الحرارة الى 38 درجة مئوية أو أكثر</h1>
+                </div>
+
+                <div class="part">
+
+                    <div>
+                        <img src="{{url_for('static',filename='./images/alsaratan/feel tierd.jfif')}}" alt="">
+                    </div>
+                    <h1>الشعور بالتعب والارهاق</h1>
+                </div>
+
+                <div class="part">
+                    <div>
+                        <img src="{{url_for('static',filename='./images/alsaratan/fell no hungry.jfif')}}" alt="">
+                    </div>
+                    <h1>عدم الرغبة بالاكل</h1>
+                </div>
+
+                <div class="part">
+                    <div>
+                        <img src="{{url_for('static',filename='./images/alsaratan/height.webp')}}" alt="">
+                    </div>
+                    <h1>فقدان الوزن </h1>
+                </div>
+
+                <div class="part">
+                    <div>
+                        <img src="{{url_for('static',filename='./images/alsaratan/taroq.jfif')}}" alt="">
+                    </div>
+                    <h1>التعرق ليلا</h1>
+                </div>
+
+                <div class="part">
+                    <div>
+                        <img src="{{url_for('static',filename='./images/alsaratan/sodaa.jfif')}}" alt="">
+                    </div>
+                    <h1>صداع</h1>
+                </div>
+            </div>
+
+
+        </div>
+
+
+        <h1></h1>
+        <!-- <div class="اعرف علاجك"> -->
+        <!-- <h1 class="know">اعرف علاجك</h1> -->
+        <!-- </div> -->
+
+
+        <div class="des ">
+            <h1>علاجك </h1>
+            <div class="sec_2">
+                <div class="treat">
+                    <div class="img1">
+                        <img src="{{url_for('static',filename='./images/alsaratan/jemperli.jpg')}}" alt="">
+                    </div>
+                    <h1>جيمبيرلي</h1>
+                    <div>
+                        <h1>السعر:$50</h1>
+                    </div>
+                </div>
+                <div class="treat">
+                    <div class="img2">
+                        <img src="{{url_for('static',filename='./images/alsaratan/vitrakvi cancer.jpg')}}" alt="">
+                    </div>
+                    <h1>فيترابي</h1>
+                    <div>
+                        <h1> السعر:$40</h1>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- <hr> -->
+        <hr>
+        <!-- <div class="diseases dis">
+        <h1></h1>
+        <p></p>
+    </div>
+
+    <div class="container 2">
+        <div class="part 2">
+            <h1></h1>
+            <div></div>
+        </div>
+        <div class="part 2">
+            <h1></h1>
+            <p></p>
+        </div>
+        <div class="part 2">
+            <h1></h1>
+
+        </div> -->
+
+    </div>
+    <hr>
+    </div>
+
+    <footer>
+
+        <h1>
+            & copyright جميع الحقوق محفوظة - موقع صحتك
+        </h1>
+
+    </footer>
+
+
+
+
+
+</body>
+
+</html>

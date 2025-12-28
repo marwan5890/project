@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/main_diseases.css')}}">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أمراض الصدر</title>
+</head>
+
+<body>
+     <header>
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+            <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+
+    <section class="container">
+        <div class="card">
+            <div><img src=" {{url_for('static',filename='././images/asthum 1.jpeg')}}" alt="الربو"></div>
+            <div>
+                <h1>الربو</h1>
+                <a href="{{url_for('asthma2')}}"><button>مزيد من المعلومات</button></a> 
+            </div>
+        </div>
+
+        <div class="card">
+            <div><img src="{{url_for('static',filename='././images/pneumonia 2.jpeg')}}" alt="الالتهاب الرئوي"></div>
+            <div>
+                <h1>الالتهاب الرئوي</h1>
+                <a href="{{url_for('pneumonia2')}}"><button>مزيد من المعلومات</button></a> 
+            </div>
+        </div>
+
+        <div class="card">
+            <div><img src="{{url_for('static',filename='././images/pulmonary tuberculosis 3.jpeg')}}" alt="السل الرئوي"></div>
+            <div>
+                <h1>السل الرئوي</h1>
+                <a href="../../html/"><button>مزيد من المعلومات</button></a> 
+            </div>
+        </div>
+
+        <div class="card">
+            <div><img src="{{url_for('static',filename='././images/lung cancer 3.jpeg')}} " alt="سرطان الرئة"></div>
+            <div>
+                <h1>سرطان الرئة</h1>
+                <a href="../../html/"><button>مزيد من المعلومات</button></a> 
+            </div>
+        </div>
+    </section>
+    
+</body>
+</html>

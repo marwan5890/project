@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/description.css')}}">
+ <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+</head>
+
+<body>
+
+    <header>
+
+        <ul>
+          <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+
+    <div class="allpage">
+
+        <div class="container">
+
+            <img src="{{url_for('static',filename='./images/fakr aldam/heading.jfif')}}" alt="">
+
+
+        </div>
+
+        <div class="الاعراض">
+            <h1> الاعراض</h1>
+        </div>
+
+        <div class="sec_1">
+
+
+            <div class="part">
+                <div>
+                    <img src="{{url_for('static',filename='./images/fakr aldam/feel tierd.jfif')}}" alt="">
+                </div>
+                <h1>الشعور بالإرهاق والضعف</h1>
+            </div>
+            <div class="part">
+                <div>
+                    <img src="{{url_for('static',filename='./images/fakr aldam/shob algeld.jfif')}}" alt="">
+                </div>
+                <h1>شحوب الجلد أو اصفراره</h1>
+            </div>
+            <div class="part">
+                <div>
+                    <img src="{{url_for('static',filename='./images/fakr aldam/head pain.jfif')}}" alt="">
+                </div>
+                <h1>الصداع</h1>
+            </div>
+        </div>
+
+        <div class="des">
+            <h1>اعرف علاجك</h1>
+            <div class="sec_2">
+
+                <div class="treat">
+                    <div class="img1">
+                        <img src="{{url_for('static',filename='./images/fakr aldam/meth.jfif')}}" alt="">
+                    </div>
+                    <h1>محلول ميثيكوبال</h1>
+                    <div>
+                        <h1>السعر:$23.47</h1>
+                    </div>
+                </div>
+                <div class="treat">
+                    <div class="img2">
+                        <img src="{{url_for('static',filename='./images/fakr aldam/fenofer.jfif')}}" alt="">
+                    </div>
+                    <h1>فينوفار</h1>
+                    <div>
+                        <h1> السعر : $338</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <footer>
+
+        <h1>
+            & copyright جميع الحقوق محفوظة - موقع صحتك
+        </h1>
+
+    </footer>
+
+</body>
+
+</html>

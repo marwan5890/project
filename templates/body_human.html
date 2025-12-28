@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+      <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/body.css')}}">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+
+
+   <div class="body">
+
+    <div class="body_h2">
+        <h1>أمراض عامة</h1>
+
+        <div class="disease1">
+            <div><img src="{{url_for('static',filename='./images/blood.webp')}}" alt=""></div>
+            <div>فقر الدم</div>
+        </div>
+
+        <div class="disease1">
+            <div><img src="{{url_for('static',filename='./images/sugar.jpg')}}" alt=""></div>
+            <div>مرض السكري</div>
+        </div>
+
+        <div class="disease1">
+            <div><img src="{{url_for('static',filename='./images/blood2.webp')}}" alt=""></div>
+            <div>ارتفاع ضغط الدم</div>
+        </div>
+
+        <div class="disease1">
+            <div><img src="{{url_for('static',filename='./images/obesity.webp')}}" alt=""></div>
+            <div>السمنة</div>
+        </div>
+    </div>
+
+
+    <div class="body_h1">
+        <h1>
+            اختر المكان المصاب فيه
+        </h1>
+
+        <div>
+            <img src="{{url_for('static',filename = './images/2tq8_6evf_220113 (1).jpg')}}" usemap="#body">
+            <map name="body">
+                <area target="" alt="" title="اعرف اكثر عن امراض الصدر"
+                    href="{{url_for('chest')}}"
+                    coords="156,149,143,140,131,157,123,174,121,188,121,200,127,203,137,204,146,200,155,200,156,183,156,172,156,144,176,145,181,140,184,179,187,190,194,195,201,197,211,204,212,187,206,166,200,149,187,137,182,148,150,139"
+                    shape="poly">
+                <area target="" alt="" title="اعرف اكثر عن امراض المخ "
+                    href="{{url_for('brain')}}"
+                    coords="158,48,145,32,144,40,149,23,160,19,174,19,183,22,189,30,189,38,184,43,177,45,174,49,163,48,149,44"
+                    shape="poly">
+                <area target="" alt="" title="اعرف اكثر عن امراض القلب"
+                    href="{{url_for('heart')}}"
+                    coords="183,205,164,200,158,186,164,178,176,177,181,182,183,194,158,169,160,155,176,155,171,170,176,165"
+                    shape="poly">
+                <area target="" alt="" title="اعرف اكثر عن امراض الكبد"
+                    href="{{url_for('liver_disease')}}"
+                    coords="131,246,125,228,125,214,136,208,146,203,156,203,162,203,171,208,173,218,174,223"
+                    shape="poly">
+                <area target="" alt="" title="اعرف اكثر عن امراض المعدة "
+                    href="{{url_for('stomach_disease')}}"
+                    coords="181,211,188,208,195,209,205,209,207,219,207,229,202,235,198,239,189,241,182,246,171,236,181,243,173,246"
+                    shape="poly">
+                <area target="" alt="" title="اعرف اكثر عن امراض الكليتان"
+                    href="{{url_for('kidney')}}"
+                    coords="181,250,188,243,195,247,198,255,198,264,192,269,185,261,150,263,146,267,137,270,134,261,137,250,144,244,155,250"
+                    shape="poly">
+            </map>
+        </div>
+    </div>
+
+</div>
+
+</body>
+
+</html>

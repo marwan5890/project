@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>الالتهاب الرئوي - الأعراض والنصائح</title>
+ <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--fourth-bg-color);
+            margin: 0;
+            padding: 0;
+            color: #222;
+            text-align: center;
+        }
+
+        .content {
+            max-width: 600px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #0277bd;
+        }
+
+        ul {
+            text-align: right;
+            line-height: 1.8;
+            margin: 10px 20px;
+        }
+
+        .tips {
+            background: #e3f2fd;
+            padding: 10px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header>
+
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+
+
+
+    <div class="content">
+        <h2>ما هو الالتهاب الرئوي؟</h2>
+        <p>
+            الالتهاب الرئوي هو عدوى تصيب أنسجة الرئتين وتؤدي إلى امتلاء الحويصلات الهوائية بالسوائل أو القيح،
+            مما يسبب صعوبة في التنفس والسعال المستمر.
+        </p>
+
+        <h2>الأعراض الشائعة</h2>
+        <ul>
+            <li>كحة مصحوبة ببلغم أو بدون بلغم.</li>
+            <li>ارتفاع في درجة الحرارة أو قشعريرة.</li>
+            <li>ضيق وصعوبة في التنفس.</li>
+            <li>ألم في الصدر يزداد مع التنفس أو السعال.</li>
+            <li>إرهاق عام وضعف في الشهية.</li>
+        </ul>
+
+        <h2>نصائح وإرشادات</h2>
+        <div class="tips">
+            <ul>
+                <li>اشرب كميات كافية من الماء والسوائل الدافئة لتسهيل إخراج البلغم.</li>
+                <li>احصل على قسط كافٍ من الراحة والنوم.</li>
+                <li>تجنب التدخين أو التعرض للدخان.</li>
+                <li>احرص على تناول الأدوية التي يصفها الطبيب بانتظام.</li>
+                <li>تطعيم الأطفال وكبار السن ضد الإنفلونزا والالتهاب الرئوي يقلل من خطر الإصابة.</li>
+            </ul>
+        </div>
+
+        <h2>متى يجب زيارة الطبيب فورًا؟</h2>
+        <ul>
+            <li>ضيق شديد في التنفس أو صعوبة في الكلام.</li>
+            <li>ارتفاع درجة الحرارة لأكثر من 39° مئوية رغم تناول العلاج.</li>
+            <li>ازرقاق في الشفاه أو أطراف الأصابع.</li>
+        </ul>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/doctors.css')}}">
+
+
+</head>
+
+<body>
+    <header>
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+
+
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+
+    <div class="big">
+
+
+        <div class="big1">
+            <h1> اختار مرشد علاجك </h1>
+
+            <ul>
+                <a href="{{url_for('doctors')}}">
+                    <li> امراض الصدر </li>
+                </a>
+                <a href="{{url_for('heart_d')}}">
+                    <li> امراض القلب </li>
+                </a>
+                <a href="{{url_for('kidneys_d')}}">
+                    <li> امراض الكليتان </li>
+                </a>
+                <a href="{{url_for('Diabetes_d')}}">
+                    <li> مرض السكري </li>
+                </a>
+                <a href="{{url_for('Obesity_d')}}">
+                    <li> مرض السمنة </li>
+                </a>
+                <a href="{{url_for('Anemia_d')}}">
+                    <li> مرض فقر الدم </li>
+                </a>
+                <a href="{{url_for('Stomach_d')}}">
+                    <li> امراض المعدة </li>
+                </a>
+                <a href="{{url_for('Liver_d')}}">
+                    <li> امراض الكبد </li>
+                </a>
+
+
+
+
+            </ul>
+
+
+
+
+
+
+        </div>
+
+
+        <div class="container">
+
+    <h2> أطباء أمراض الكلى </h2>
+
+    <div class="big2">
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. حسام موافي </h1>
+            <p> القاهرة / الدقي | 0227494006</p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. محمد رشوان </h1>
+            <p> القاهرة / مدينة نصر | 01234567890</p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. طارق العريني </h1>
+            <p> القاهرة / المعادي | 01023456789</p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. هشام عرفة </h1>
+            <p> القاهرة / مصر الجديدة | 0224170070</p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. أكرم عاصم </h1>
+            <p> القاهرة / التجمع الخامس | 01098765432</p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. إسلام أسامة كريم </h1>
+            <p> القاهرة / مدينة نصر | 01122334455</p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. محمد عزيز </h1>
+            <p> القاهرة / المعادي | 01055667788</p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. مدحت عتمان </h1>
+            <p> القاهرة / الزمالك | 01299887766</p>
+        </div>
+
+    </div>
+
+</div>

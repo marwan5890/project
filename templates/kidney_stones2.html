@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>حصوات الكلى - الأعراض والنصائح</title>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--fourth-bg-color);
+            margin: 0;
+            padding: 0;
+            color: #222;
+            text-align: center;
+        }
+
+        .content {
+            max-width: 600px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #0277bd;
+        }
+
+        ul {
+            text-align: right;
+            line-height: 1.8;
+            margin: 10px 20px;
+        }
+
+        .tips {
+            background: #e1f5fe;
+            padding: 10px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+ <header>
+
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+
+
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+    
+
+    <div class="content">
+        <h2>الأعراض الشائعة</h2>
+        <ul>
+            <li>ألم شديد في أسفل الظهر أو أحد الجانبين.</li>
+            <li>ألم ينتقل إلى أسفل البطن أو المنطقة التناسلية.</li>
+            <li>وجود دم في البول أو تغير لونه إلى الوردي أو البني.</li>
+            <li>كثرة التبول أو حرقة أثناء التبول.</li>
+            <li>غثيان أو تقيؤ في بعض الحالات.</li>
+        </ul>
+
+        <h2>نصائح وإرشادات</h2>
+        <div class="tips">
+            <ul>
+                <li>اشرب كميات كافية من الماء يوميًا (2–3 لتر على الأقل).</li>
+                <li>قلل من تناول الملح والبروتين الحيواني الزائد.</li>
+                <li>تجنب المشروبات الغازية الغنية بالفوسفور.</li>
+                <li>تناول الأطعمة الغنية بالكالسيوم من مصادر طبيعية باعتدال.</li>
+                <li>راجع الطبيب عند وجود ألم شديد أو دم في البول لتحديد نوع الحصوة والعلاج المناسب.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

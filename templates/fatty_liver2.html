@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>الكبد الدهني - الأعراض والنصائح</title>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--fourth-bg-color);
+            margin: 0;
+            padding: 0;
+            color: #222;
+            text-align: center;
+        }
+
+        .content {
+            max-width: 600px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2e7d32;
+        }
+
+        ul {
+            text-align: right;
+            line-height: 1.8;
+            margin: 10px 20px;
+        }
+
+        .tips {
+            background: #e8f5e9;
+            padding: 10px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+     <header>
+
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+
+
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+    
+
+    <div class="content">
+        <h2>الأعراض الشائعة</h2>
+        <ul>
+            <li>تعب أو إرهاق مزمن بدون سبب واضح.</li>
+            <li>ألم أو ثقل في الجزء العلوي الأيمن من البطن.</li>
+            <li>زيادة طفيفة في إنزيمات الكبد عند الفحص.</li>
+            <li>في الحالات المتقدمة: اصفرار الجلد أو تورم في البطن.</li>
+        </ul>
+
+        <h2>نصائح وإرشادات</h2>
+        <div class="tips">
+            <ul>
+                <li>الحفاظ على وزن صحي وممارسة النشاط البدني بانتظام.</li>
+                <li>اتباع نظام غذائي متوازن غني بالخضروات وقليل الدهون المشبعة.</li>
+                <li>تجنّب تناول الكحول والدهون المهدرجة.</li>
+                <li>متابعة وظائف الكبد بشكل دوري مع الطبيب.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

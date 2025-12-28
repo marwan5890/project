@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/main_diseases.css')}}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+
+
+
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+
+    <section class="container">
+        <div class="card">
+            <div><img src="{{url_for('static',filename='././images/images.jpeg')}}" alt=""></div>
+            <div>
+                <h1>التهاب الكبد الفيروسي</h1>
+              <a href="{{url_for('Viral_Hepatitis2')}}"> <button> Get more info</button></a> 
+            </div>
+        </div>
+        <div class="card">
+            <div><img src="{{url_for('static',filename='././images/liver2.jpeg')}}" alt=""></div>
+            <div>
+                <h1>تليف الكبد</h1>
+              <a href="../../html/"> <button> Get more info</button></a> 
+            </div>
+
+        </div>
+        <div class="card">
+            <div><img src="{{url_for('static',filename='././images/liver3.jpeg')}}" alt=""></div>
+            <div>
+                <h1>الكبد الدهني</h1>
+              <a href="{{url_for('fatty_liver2')}}"> <button> Get more info</button></a> 
+            </div>
+        </div>
+        <div class="card">
+            <div><img src="{{url_for('static',filename='././images/liver4.jpeg')}} " alt=""></div>
+            <div>
+                <h1>سرطان الكبد</h1>
+              <a href="../../html/"> <button> Get more info</button></a> 
+            </div>
+        </div>
+    </section>
+    
+</body>
+</html>

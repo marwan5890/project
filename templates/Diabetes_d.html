@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/doctors.css')}}">
+
+
+</head>
+
+<body>
+    <header>
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+
+
+
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+
+    <div class="big">
+
+
+        <div class="big1">
+            <h1> اختار مرشد علاجك </h1>
+
+            <ul>
+                <a href="{{url_for('doctors')}}">
+                    <li> امراض الصدر </li>
+                </a>
+                <a href="{{url_for('heart_d')}}">
+                    <li> امراض القلب </li>
+                </a>
+                <a href="{{url_for('kidneys_d')}}">
+                    <li> امراض الكليتان </li>
+                </a>
+                <a href="{{url_for('Diabetes_d')}}">
+                    <li> مرض السكري </li>
+                </a>
+                <a href="{{url_for('Obesity_d')}}">
+                    <li> مرض السمنة </li>
+                </a>
+                <a href="{{url_for('Anemia_d')}}">
+                    <li> مرض فقر الدم </li>
+                </a>
+                <a href="{{url_for('Stomach_d')}}">
+                    <li> امراض المعدة </li>
+                </a>
+                <a href="{{url_for('Liver_d')}}">
+                    <li> امراض الكبد </li>
+                </a>
+
+
+
+            </ul>
+
+
+
+
+
+
+        </div>
+
+
+      <div class="container">
+
+    <h2> أطباء مرضى السكري والغدد الصماء </h2>
+
+    <div class="big2">
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> المعهد القومي للسكر والغدد الصماء </h1>
+            <p> القاهرة / كسر العيني | 0225315477 - 0223643233 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. أحمد عبدربه </h1>
+            <p> القاهرة الجديدة / التجمع الخامس | 01201111344 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. مينا واصف جرجس </h1>
+            <p> مصر الجديدة / ميدان سفير | 01201111344 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. علاء الحصري </h1>
+            <p> مصر الجديدة / جسر السويس | 01201111344 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. ميادة فرج </h1>
+            <p> مدينة نصر / ميدان الساعة | 01201111344 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. هبه سدراك </h1>
+            <p> وسط البلد / القصر العيني | 01201111344 </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. مدحت عقل </h1>
+            <p> المنيل / شارع المنيل | لم يُذكر رقم محدد </p>
+        </div>
+
+        <div class="box1">
+            <div>
+                <img src="{{url_for('static',filename='./images/1f3b44c84f9b1d7e2568647fb80327be.jpg')}}" alt="">
+            </div>
+            <h1> د. هالة العيسوي </h1>
+            <p> المعادي / مستشفى الأندلسية | لم يُذكر رقم محدد </p>
+        </div>
+
+    </div>
+</div>

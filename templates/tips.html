@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tips</title>
+ <link rel="stylesheet" href="{{ url_for('static', filename = 'css/header.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename = 'css/tips.css')}}">
+</head>
+
+<body>
+    <header>
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الامراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معانا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر أصابتك</a></li>
+              <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف علي نفسك</a></li>
+
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='./images/logo.png')}}" alt="">
+        </div>
+    </header>
+
+    <div class="G">
+
+        <div class="R">
+        </div>
+
+        <h1>نصائح عامة</h1>
+        <ul>
+
+            <li>لازم كل يوم تنام من 6 الى 8 ساعات</li>
+            <li>لو مرضت لازم تتابع مع الدكتور</li>
+            <li>تغسل ايدك قبل الأكل لكي لا تأتي جراثيم في بطنك</li>
+            <li>لا تسهر ونام من صلاة العشاء الى صلاة الفجر</li>
+            <li>لا تجلس على الهاتف اكثر من ساعة في اليوم</li>
+            <li>اجعل نفسك قريب من الله</li>
+            <li>لا تكثر من اكل الحلويات</li>
+        </ul>
+    </div>
+
+
+
+    <footer>
+
+        <h1>
+            & copyright جميع الحقوق محفوظة - موقع صحتك
+        </h1>
+
+    </footer>
+
+</body>
+
+</html>

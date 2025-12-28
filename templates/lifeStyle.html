@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life style</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/header.css') }}">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: var(--third-bg-color);
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: var(--fourth-bg-color);
+            padding: 25px 30px;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 450px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            margin: 100px auto 40px auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--main-bg-color);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: var(--main-bg-color);
+        }
+
+        select,
+        input[type="number"] {
+            width: 100%;
+            padding: 8px 10px;
+            border-radius: 6px;
+            border: none;
+            margin-bottom: 15px;
+            background-color: var(--third-bg-color);
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: var(--secondary-bg-color);
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background-color: var(--main-bg-color);
+        }
+
+        .result {
+            margin-top: 20px;
+            padding: 12px;
+            background-color: var(--third-bg-color);
+            border-radius: 8px;
+            text-align: center;
+            color: var(--main-bg-color);
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <ul>
+            <li><a href="{{url_for('home')}}">الصفحة الرئيسية</a></li>
+            <li><a href="{{url_for('diseases')}}">الأمراض</a></li>
+            <li><a href="{{url_for('tips')}}">نصائح</a></li>
+            <li><a href="{{url_for('contact')}}">تواصل معنا</a></li>
+            <li><a href="{{url_for('doctors')}}">اختر طبيبك</a></li>
+            <li><a href="{{url_for('body_human')}}">اختر إصابتك</a></li>
+            <li><a href="{{url_for('summary')}}">تلخيص المقالات</a></li>
+            <li><a href="{{url_for('lifestyle')}}">اكشف على نفسك</a></li>
+        </ul>
+
+        <div class="logo">
+            <img src="{{url_for('static',filename='images/logo.png')}}" alt="Logo">
+        </div>
+    </header>
+
+    <h2 style="margin-top:40px;">Early Detection of Future Heart Disease Risk</h2>
+    <p style="text-align:center; color:#3674B5; margin-top:50px;">
+        Life Style & Health Indicators Based Prediction
+    </p>
+
+
+
+    <div class="container">
+        <h2>Life Style Prediction</h2>
+
+        <form method="POST">
+
+            {% for col in
+            ["Chest_Pain","Shortness_of_Breath","Fatigue","Palpitations","Dizziness","Swelling","Pain_Arms_Jaw_Back","Cold_Sweats_Nausea","High_BP","High_Cholesterol","Diabetes","Smoking","Obesity","Sedentary_Lifestyle","Family_History","Chronic_Stress"]
+            %}
+
+            <label>{{ col.replace("_" , " ") }}:</label>
+            <select name="{{ col }}" required>
+                <option value="1">Yes</option>
+                <option value="0">No</option>
+            </select>
+
+            {% endfor %}
+
+            <label>Gender:</label>
+            <select name="Gender" required>
+                <option value="1">Male</option>
+                <option value="0">Female</option>
+            </select>
+
+            <label>Age:</label>
+            <input type="number" name="Age" required>
+
+            <button type="submit">Predict</button>
+        </form>
+
+        {% if result %}
+        <div class="result">
+            Result: {{ result }}
+        </div>
+        {% endif %}
+    </div>
+
+</body>
+
+</html>
